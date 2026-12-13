@@ -141,9 +141,9 @@ function GuidePage() {
               </p>
 
               <div className="terminal-4 py-10">
-                <h1 className="text-4xl font-bold">1. Install Globally</h1>
+                <h1 className="text-4xl font-bold">1. Use the package</h1>
                 <p className="text-[var(--dark-light)] py-8">
-                  To use webgen as a globally executable command:
+                  follow this command to use the package:
                 </p>
 
                 <div class="bash-terminal border-1 ">
@@ -154,32 +154,12 @@ function GuidePage() {
                   </div>
                   <div class="terminal-content py-5 px-5">
                     <pre class="command">
-                      <span className="text-blue-600">pnpm</span> add -g
-                      @novalhikari/webgen-cli
+                      <span className="text-blue-600">pnpm</span> create @novalhikari/webgen
                     </pre>
                   </div>
                 </div>
               </div>
 
-              <div className="terminal-5 py-10">
-                <h1 className="text-4xl font-bold">2. Run the tool</h1>
-                <p className="text-[var(--dark-light)] py-8">
-                  Now, you can execute the command from anywhere:
-                </p>
-
-                <div class="bash-terminal border-1 ">
-                  <div class="terminal-header border-b-1 py-3 px-5">
-                    <span class="dot green"></span>
-                    <span class="dot yellow"></span>
-                    <span class="dot red"></span>
-                  </div>
-                  <div class="terminal-content py-5 px-5">
-                    <pre class="command">
-                      <span className="text-blue-600">webgen</span>
-                    </pre>
-                  </div>
-                </div>
-              </div>
               <div className="btn-page mt-12 flex justify-center w-full gap-5">
                 <div className="btn-page-prev w-full">
                   <a
@@ -372,28 +352,6 @@ function GuidePage() {
             <h1 className="text-5xl font-bold">Command Line Interface</h1>
             <hr className="my-4 border-t-px" />
             <div className="opsi">
-              <h1 className="text-3xl font-bold mb-12">Webgen CLI</h1>
-              <p className="mb-5">
-                <mark className="bg-[var(--border)] text-gray-100 py-2 px-2 font-bold rounded-sm text-sm">
-                  Webgen
-                </mark>
-              </p>
-              <p className="mb-12">starting from global webgen command</p>
-
-              <h1 className="text-2xl font-bold mb-5">Usage</h1>
-              <div className="bash-terminal border-1 mb-12">
-                <div className="terminal-header border-b-1 py-3 px-5 flex gap-2">
-                  <span className="dot green w-3 h-3 rounded-full bg-green-500"></span>
-                  <span className="dot yellow w-3 h-3 rounded-full bg-yellow-400"></span>
-                  <span className="dot red w-3 h-3 rounded-full bg-red-500"></span>
-                </div>
-                <div className="terminal-content py-5 px-5 bg-black text-white rounded-b-md">
-                  <pre className="command">
-                    <span className="text-blue-400">webgen</span>
-                  </pre>
-                </div>
-              </div>
-
               <h1 className="text-2xl font-bold mb-5">Options</h1>
               <div className="overflow-x-auto">
                 <table className="min-w-full text-left border border-gray-300 dark:border-gray-700">
